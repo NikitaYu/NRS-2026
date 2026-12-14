@@ -99,7 +99,7 @@
           "type": "image",
           "settings": {
             "heading": "",
-            "image": "shopify://shop_images/best_price.png",
+            "image": "shopify://shop_images/best_price.jpg",
             "link": ""
           }
         },
@@ -125,8 +125,8 @@
             "desc_alignment": "left",
             "desc_pos": "bottom",
             "fontsize_des": 22,
-            "margin_top_des": 0,
-            "margin_bottom": 23,
+            "margin_top_des": 100,
+            "margin_bottom": 100,
             "des_color": "#3c3c3c"
           }
         },
@@ -223,14 +223,7 @@
           "type": "text",
           "settings": {
             "heading": "",
-            "text": "<div style=\"font-size:smaller; line-height:1.1; text-align:center;\">\n<h5>*NO SAME DAY SHIPPING ON CUSTOM ORDERS</h5>\n</div>"
-          }
-        },
-        "text_QiEcAD": {
-          "type": "text",
-          "settings": {
-            "heading": "",
-            "text": "<div style=\"font-size:smaller; line-height:1.1; text-align:center;\">\n<h3><b>Returns of Giant Number Panels, Giant Price Points and Custom Word Panels:</b></h3>\nThese products are custom and made to order therefore are nonreturnable and nonrefundable. <br><br><b style=\"\">If you order it, you own it.</b>\n</div>"
+            "text": "<div style=\"font-size:smaller; line-height:1.1; text-align:center;\">\n<h3 style=\"color:red\">Returns of Giant Number Panels, Giant Price Points and Custom Word Panels:</h3>\nThese products are custom and made to order therefore are nonreturnable and nonrefundable. <br><b style=\"color: red !important;\">If you order it, you own it.</b>\n</div>"
           }
         }
       },
@@ -247,8 +240,7 @@
         "image_39yMqR",
         "text_RdxVkz",
         "image_UFnw3A",
-        "text_h84HRR",
-        "text_QiEcAD"
+        "text_h84HRR"
       ],
       "custom_css": [
         ".page-sidebar + .page-content {width: calc(100% - 310px);}",
@@ -256,7 +248,7 @@
       ],
       "settings": {
         "container": "1170",
-        "padding_full_width": 55,
+        "padding_full_width": 100,
         "colors_bg": "rgba(0,0,0,0)",
         "colors_bg_gradient": "",
         "sidebar_collapse": "none",
@@ -299,10 +291,10 @@
         "product_space_between_vert_mb": 16,
         "product_space_between_horiz_desk": 60,
         "product_space_between_horiz_mb": 30,
-        "mg_top_desktop": 50,
+        "mg_top_desktop": 80,
         "mg_top_tablet": 50,
         "mg_top_mobile": 35,
-        "mg_bottom_desktop": 50,
+        "mg_bottom_desktop": 100,
         "mg_bottom_tablet": 40,
         "mg_bottom_mobile": 30
       }
